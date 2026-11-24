@@ -1,0 +1,83 @@
+body {
+  margin: 0;
+  background: #f5f7fa;
+  color: #1a1a1a;
+  font-family: Arial, sans-serif;
+  font-size: 18px;
+  line-height: 1.6;
+  display: block;
+}
+
+#root {
+  width: auto;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  text-align: left;
+}
+
+.contenedor {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+h2 {
+  font-size: 2rem;
+  margin: 0 0 1rem;
+}
+
+button {
+  padding: 0.75rem 1.5rem;
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: #fff;
+  background: #1d4ed8;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1e3a8a;
+}
+
+.lista {
+  list-style: none;
+  margin: 2rem 0 0;
+  padding: 0;
+}
+
+.usuario {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+  padding: 1rem;
+   background: #eef4ff;
+  border: 1px solid #c7d7f5;
+  border-left: 6px solid #1d4ed8;
+  border-radius: 10px;
+}
+
+.usuario img {
+  width: 64px;
+  height: 64px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.nombre {
+  font-weight: bold;
+  font-size: 1.2rem;
+    color: #1e3a8a;
+}
+
+.dato {
+  color: #4a4a4a;
+  overflow-wrap: anywhere;
+}
+
+.cabecera {
+  text-align: center;
+}

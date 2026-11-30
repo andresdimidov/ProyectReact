@@ -121,5 +121,18 @@ CORS es un mécanismo de seguridad del navegador que controla si una página web
 
 Lo añadí sin problemas lo añadí primero al array de la api y luego en la function del componente LisaUsuarios.jsx trate ese nuevo dato para mostrarlo por pantalla. 
 
-## Estetica de la web 
+## Estetica de la web Prototipo en Figma 
 
+Enlace de mi proyecto en Figma https://www.figma.com/design/UcWKswwmO8kGpR9mQUPFxW/Listado-de-usuarios?node-id=0-1&t=ai4Yyr8jE1IXxGez-1
+
+![Captura de la aplicación](./src/assets/Figma.png)
+
+## Imagenes de la web 
+
+![Captura de la aplicación](./src/assets/WebFoto1.png)
+
+![Captura de la aplicación](./src/assets/WebFoto2.png)
+
+![Captura de la aplicación](./src/assets/WebFoto3.png)
+
+![Captura de la aplicación](./src/assets/WebFoto4.png)
